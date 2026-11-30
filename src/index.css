@@ -1,0 +1,95 @@
+*
+{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+}
+html,body
+{
+  height: 100%;
+  width: 100%;
+
+ 
+}
+
+.allproducts
+{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 20px;
+}
+.product
+{
+ display: block;
+ width: 300px;
+ text-align: center;
+ padding: 20px;
+ background-color: rgb(72, 72, 72);
+ border-radius: 20px;
+ 
+}
+.product img
+{
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+.home
+{
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+text-align: center;
+}
+.home h1
+{
+  font-size: 80px;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+.home .btn
+{
+  padding: 20px 30px;
+  font-size: 40px;
+  border-radius: 15px;
+  border: none;
+  transition: all ease 0.3s;
+  background-color: rgb(150, 240, 240);
+}
+.home .btn:active
+{
+  scale: 0.85;
+}
+
+
+.pro
+{ 
+ 
+  position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+text-align: center;
+
+text-decoration: none;
+}
+.pro img 
+{
+  height: 30%;
+  width: 30%;
+}
+.pro h2
+{
+ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ text-decoration: none;
+ font-weight: 500;
+}
+.pro h5
+{
+  margin-top: 45px;
+  font-size: 45px;
+  font-weight: 300;
+  font-family: 'Times New Roman', Times, serif;
+}
